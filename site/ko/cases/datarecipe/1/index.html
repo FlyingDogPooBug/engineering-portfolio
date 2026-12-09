@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문제 정의와 데이터의 출처 · 권용민</title>
+<link rel="stylesheet" href="../../../../portfolio.css">
+<link rel="alternate" hreflang="ko" href="index.html">
+<link rel="alternate" hreflang="en" href="../../../../en/cases/datarecipe/1/index.html">
+</head>
+<body><a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><a class="wordmark" href="../../../index.html">권용민</a><nav aria-label="언어 선택"><a href="../../../../index.html">언어 선택</a><a href="../../../../en/cases/datarecipe/1/index.html" hreflang="en" lang="en">English</a></nav></header><div class="shell"><aside><nav aria-label="목차">
+<a href="../../../index.html" class="toc">목차</a>
+<details><summary>A-FA 시즌 기록</summary><ul><li><a href="../../../seasons/baja-2022/index.html">2022 · Baja A-Farrani</a></li><li><a href="../../../seasons/a12-2023/index.html">2023 · e-Formula A12</a></li><li><a href="../../../seasons/afa-2024/index.html">2024 · A13 팀 연혁</a></li><li><a href="../../../seasons/aef25-2025/index.html">2024–2025 · AEF-25 드라이버</a></li><li><a href="../../../seasons/aef26-2026/index.html">2025–2026 · AEF-26 팀장·서스펜션</a></li></ul></details><details><summary>다른 프로젝트와 성과</summary><ul><li><a href="../../../work/zeroerror/index.html">0ERROR · 냉각 설비 이상 감지</a></li><li><a href="../../../work/coursework/index.html">전공 프로젝트와 EV 실습</a></li><li><a href="../../../work/research/index.html">차량 연구와 기술 집필</a></li><li><a href="../../../work/awards/index.html">주요 수상</a></li></ul></details><details><summary>설계·제작 사례</summary><ul><li><a href="../../roll/index.html">스프링 세팅을 숫자로 비교하다</a></li><li><a href="../../bellcrank/index.html">가벼운 형상을, 만들 수 있는 부품으로</a></li><li><a href="../../battery/index.html">해석한 형상을, 실차 부품으로.</a></li><li><a href="../../leadership/index.html">다음 팀이 이해할 수 있도록.</a></li><li><a href="../../collaboration/index.html">부품 구매·외주 제작과 후원</a></li></ul></details><details open><summary>공모전·기획·콘텐츠</summary><ul><li><a href="../index.html" aria-current="page">같은 운전주기가 평가에 섞이지 않도록</a></li><li><a href="../../istans/index.html">자동차 산업을 계량적으로 이해하다</a></li><li><a href="../../studyspace/index.html">열람실 혼잡을 예측하고 공간을 나누다</a></li><li><a href="../../jecheon/index.html">제천 제조업 데이터에서 실증지원 정책으로</a></li><li><a href="../../youthvalidation/index.html">아이디어 다음에, 첫 검증을 지원하다</a></li><li><a href="../../watermonitoring/index.html">순환수 설비의 변화를 함께 살피다</a></li><li><a href="../../coolingenergy/index.html">냉각 상태와 전력을 함께 판단하다</a></li><li><a href="../../prelab/index.html">실험 전 5분, 안전을 확인하는 절차</a></li><li><a href="../../wayfinding/index.html">병원 안내지도와 QR 길찾기를 하나로</a></li><li><a href="../../liftguard/index.html">LiftGuard Edge · 기존 승강기의 상태를 살피다</a></li><li><a href="../../firstexperiment/index.html">첫실험 패스 · 멈춘 연구의 다음 단계</a></li><li><a href="../../learningloop/index.html">실패를 데이터로 바꾸는 법</a></li><li><a href="../../trafficcampaign/index.html">방향지시등은, 생각을 전하는 자막</a></li><li><a href="../../hwaseongmedia/index.html">화성을 이야기하는 세 가지 형식</a></li><li><a href="../../publichealth/index.html">공공의료, 우리 곁의 이야기</a></li></ul></details><details><summary>설계 자료</summary><ul><li><a href="../../afa-design/index.html">A-FA 설계보고서 상세 기록</a></li></ul></details></nav></aside>
+<main id="main"><p class="breadcrumb">← <a href="../index.html">상위 페이지</a></p><h1>문제 정의와 데이터의 출처</h1><h2>서로 다른 행이 독립된 실험은 아닙니다</h2>
+<p>긴 센서 신호를 짧게 나누면 데이터 행 수는 많아집니다. 그러나 같은 운전에서 나온 구간들은 운전 조건과 시간의 맥락을 공유합니다. 이들을 무작위로 나누면 학습과 시험에 같은 원본 운전의 일부가 들어갈 수 있습니다. 이 프로젝트는 모델의 성능을 높이기 전에 평가의 구분이 무엇을 의미하는지 확인하는 질문에서 출발했습니다.</p>
+<h2>실제 사용한 자료</h2>
+<p>UCI 공개 유압설비 데이터의 60초 운전주기 2,205개를 5초 구간 26,460개로 정리했습니다. 8개 센서의 요약 변수 32개와 원본 주기·구간·분할을 추적하는 메타데이터를 연결했습니다. 자체 냉각 테스트베드에서 수집한 실험 데이터는 아닙니다.</p>
+<h2>제 역할과 팀의 맥락</h2>
+<p>0ERROR 팀의 대회 대표로 평가 구조의 기획과 분석 결과 정리를 설명합니다. 데이터 처리 코드와 원고에는 AI 보조가 활용됐습니다. 코드 파일이 존재한다는 사실만으로 전체 파이프라인을 제가 독자 구현했다고 표현하지 않습니다. 파란학기 팀장과 이 대회의 대표 역할도 구분합니다.</p>
+<h2>설계한 점검 기준</h2>
+<p>분할 사이의 원본 주기 식별자 교집합, 각 세트의 주기 수와 구간 수를 확인하는 방식입니다. 데이터의 행 개수만 비교하면 놓치는 출처 단위의 공유를 드러내고, 다른 사람이 분할 구조를 다시 점검할 수 있도록 CSV와 결과 기록을 남겼습니다.</p>
+<h2>왜 행을 나누는 것만으로 부족한가</h2>
+<p>원본은 UCI 공개 유압설비 데이터의 60초 운전주기2,205개입니다. 각 주기를 5초 구간12개로 나누면 26,460행이 되지만 같은 운전에서 나온 행끼리는 운전 조건을 공유합니다. 이 행을 무작위로 나누면 시험자료에도 학습 때 본 운전의 이웃 구간이 들어갈 수 있습니다. 프로젝트는 모델 정확도보다 ‘평가자료가 어떻게 만들어졌는가’라는 질문을 다뤘습니다.</p>
+<p>8개 센서의 요약변수32개와 메타데이터9개로 41열을 정리하고 원본 운전주기 식별자를 보존했습니다. 0ERROR의 상태진단 개발과 연결되는 평가 절차의 제안이지만 공개 유압유 데이터를 자체 냉각수 실험 측정값으로 바꾸어 소개하지 않습니다. 본인은 대회 대표로 평가 구조와 결과 정리에 참여했고 코드·원고에는 AI 보조가 포함됩니다.</p>
+<p>&gt; 근거: Data_AI_Challenge_2026/02_데이터레시피_등록원고_0ERROR.docx (7단계 등록원고); Data_AI_Challenge_2026/분석근거/audit_results.json (집계값); 파생 CSV 대조 기록 (CSV26,460행 재집계)</p><nav class="chapter-nav"><a href="../2/index.html">분할 비교와 실제 분석 산출물</a> · <a href="../3/index.html">접수 상태·해석·후속 검증</a></nav></main></div>
+<footer><a href="https://github.com/FlyingDogPooBug/engineering-portfolio">GitHub 저장소</a> · <a href="https://www.linkedin.com/in/yongmin-kwon-bb807939b/">LinkedIn</a></footer>
+</body></html>

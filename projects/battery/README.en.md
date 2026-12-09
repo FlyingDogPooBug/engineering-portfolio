@@ -4,7 +4,7 @@
 
 > 03 / THERMAL MANAGEMENT · TEAM PROJECT · As of October 2026
 
-For A-FA’s battery thermal-management project, I contributed component design, 3D printing, welding and static analysis. I helped translate the team’s flow-guide geometry into a part that could fit inside the battery pack.
+For A-FA’s battery thermal-management project, I contributed component design, 3D printing, and TIG welding. I helped translate the team’s flow-guide geometry into a part that could fit inside the battery pack.
 
 | Item | Details |
 |---|---|
@@ -22,7 +22,7 @@ Track records from the earlier car showed uneven temperatures across cell locati
 
 ## My fabrication contribution
 
-- Contributed component design, 3D printing, welding and static analysis.
+- Contributed component design, 3D printing, and TIG welding.
 - The team installed the printed guides and checked interference with wiring and connectors, considering fabrication and assembly together.
 - CFD analysis, optiSLang automation and the competition presentation were performed by the responsible teammates.
 

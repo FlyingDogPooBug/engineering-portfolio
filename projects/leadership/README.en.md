@@ -20,9 +20,9 @@ I wrote the chassis design report and led study sessions on frame design, struct
 
 In a coauthored paper, we described a progression from beginner to lead designer and a learning cycle of design, validation, improvement and documentation. We proposed linking design specifications, change histories, checklists and analysis and test records. Educational and operational effects still require before-and-after validation.
 
-## Preparing external tests
+## Sourcing parts and equipment
 
-I supplied damper specifications and drawings, and asked external specialists about test speeds, adjustment ranges and data formats. Their test execution is distinct from my preparation and review responsibilities.
+I checked specifications and delivery dates for an overseas Hyperco spring order and outsourced wheel hubs. I also secured welding protective equipment for the team.
 
 ## A responsible handover
 
@@ -34,7 +34,7 @@ Instrumentation, aerodynamics and battery development were shared team responsib
 
 ---
 
-Sources: experience record, chassis-design and structural-analysis study report, external-test and sponsor correspondence, and the coauthored Formula Student design-process and knowledge-management paper, pages 1, 3 and 5–8. The official study record totals five sessions and 20 hours 30 minutes.
+Sources: experience record, chassis-design and structural-analysis study report, procurement and sponsor correspondence, and the coauthored Formula Student design-process and knowledge-management paper, pages 1, 3 and 5–8. The official study record totals five sessions and 20 hours 30 minutes.
 
 This document mirrors the verified public portfolio. Individual responsibilities, team work, proposals, submissions, awards and completed work are distinguished.
 

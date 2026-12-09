@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>열관리 문제와 기계 담당의 역할 · 권용민</title>
+<link rel="stylesheet" href="../../../../portfolio.css">
+<link rel="alternate" hreflang="ko" href="index.html">
+<link rel="alternate" hreflang="en" href="../../../../en/cases/battery/1/index.html">
+</head>
+<body><a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><a class="wordmark" href="../../../index.html">권용민</a><nav aria-label="언어 선택"><a href="../../../../index.html">언어 선택</a><a href="../../../../en/cases/battery/1/index.html" hreflang="en" lang="en">English</a></nav></header><div class="shell"><aside><nav aria-label="목차">
+<a href="../../../index.html" class="toc">목차</a>
+<details><summary>A-FA 시즌 기록</summary><ul><li><a href="../../../seasons/baja-2022/index.html">2022 · Baja A-Farrani</a></li><li><a href="../../../seasons/a12-2023/index.html">2023 · e-Formula A12</a></li><li><a href="../../../seasons/afa-2024/index.html">2024 · A13 팀 연혁</a></li><li><a href="../../../seasons/aef25-2025/index.html">2024–2025 · AEF-25 드라이버</a></li><li><a href="../../../seasons/aef26-2026/index.html">2025–2026 · AEF-26 팀장·서스펜션</a></li></ul></details><details><summary>다른 프로젝트와 성과</summary><ul><li><a href="../../../work/zeroerror/index.html">0ERROR · 냉각 설비 이상 감지</a></li><li><a href="../../../work/coursework/index.html">전공 프로젝트와 EV 실습</a></li><li><a href="../../../work/research/index.html">차량 연구와 기술 집필</a></li><li><a href="../../../work/awards/index.html">주요 수상</a></li></ul></details><details open><summary>설계·제작 사례</summary><ul><li><a href="../../roll/index.html">스프링 세팅을 숫자로 비교하다</a></li><li><a href="../../bellcrank/index.html">가벼운 형상을, 만들 수 있는 부품으로</a></li><li><a href="../index.html" aria-current="page">해석한 형상을, 실차 부품으로.</a></li><li><a href="../../leadership/index.html">다음 팀이 이해할 수 있도록.</a></li><li><a href="../../collaboration/index.html">부품 구매·외주 제작과 후원</a></li></ul></details><details><summary>공모전·기획·콘텐츠</summary><ul><li><a href="../../datarecipe/index.html">같은 운전주기가 평가에 섞이지 않도록</a></li><li><a href="../../istans/index.html">자동차 산업을 계량적으로 이해하다</a></li><li><a href="../../studyspace/index.html">열람실 혼잡을 예측하고 공간을 나누다</a></li><li><a href="../../jecheon/index.html">제천 제조업 데이터에서 실증지원 정책으로</a></li><li><a href="../../youthvalidation/index.html">아이디어 다음에, 첫 검증을 지원하다</a></li><li><a href="../../watermonitoring/index.html">순환수 설비의 변화를 함께 살피다</a></li><li><a href="../../coolingenergy/index.html">냉각 상태와 전력을 함께 판단하다</a></li><li><a href="../../prelab/index.html">실험 전 5분, 안전을 확인하는 절차</a></li><li><a href="../../wayfinding/index.html">병원 안내지도와 QR 길찾기를 하나로</a></li><li><a href="../../liftguard/index.html">LiftGuard Edge · 기존 승강기의 상태를 살피다</a></li><li><a href="../../firstexperiment/index.html">첫실험 패스 · 멈춘 연구의 다음 단계</a></li><li><a href="../../learningloop/index.html">실패를 데이터로 바꾸는 법</a></li><li><a href="../../trafficcampaign/index.html">방향지시등은, 생각을 전하는 자막</a></li><li><a href="../../hwaseongmedia/index.html">화성을 이야기하는 세 가지 형식</a></li><li><a href="../../publichealth/index.html">공공의료, 우리 곁의 이야기</a></li></ul></details><details><summary>설계 자료</summary><ul><li><a href="../../afa-design/index.html">A-FA 설계보고서 상세 기록</a></li></ul></details></nav></aside>
+<main id="main"><p class="breadcrumb">← <a href="../index.html">상위 페이지</a></p><h1>열관리 문제와 기계 담당의 역할</h1><h2>기존 구조 안에서 바꿀 수 있는 부분 찾기</h2>
+<p>A-FA 팀의 배터리 열관리 프로젝트는 셀 위치에 따른 온도 차이에서 출발했습니다. 기존 주행 기록과 비교 모델을 바탕으로, 배터리 박스의 기본 구조를 유지하면서 공기가 팩 하단에 도달하도록 유로를 바꾸는 방향을 검토했습니다. 전체 시스템을 새로 만드는 대신 필요한 부품을 더하는 최소 변경 접근입니다.</p>
+<h2>제가 맡은 범위</h2>
+<p>부품 설계, 3D프린팅, 용접을 수행했고 발표대회 보고서의 초안 작성·자료 통합을 맡았습니다. CFD 해석과 optiSLang 자동화, 행사 현장 발표는 각 담당 팀원이 수행했습니다. 팀의 계산 결과를 제 독자 CFD 개발 성과로 옮기지 않습니다.</p>
+<h2>기계 설계의 요구조건</h2>
+<p>해석에서 유리한 형상이 실제 팩에 들어가려면 배선·커넥터의 공간, 기존 덮개와의 결합, 제작과 장착 가능성을 함께 고려해야 합니다. 유로 가이드를 세그먼트 덮개에 더하는 방식으로 이러한 조건을 검토했습니다. 열유동 성능과 조립 가능성은 별개의 확인 항목입니다.</p>
+<h2>보고서의 역할</h2>
+<p>설계·해석·제작·비용 자료가 서로 다른 팀원에게 분산되어 있었습니다. 이를 하나의 문제와 해결 방향으로 묶고, 기존 자원을 유지하는 제작 방향과 실제 부품 적용을 보고서에 설명했습니다. 공동 작업의 각 담당을 구분하면서도 독자가 전체 과정을 따라갈 수 있도록 정리한 경험입니다.</p>
+<h2>기존 차량 기록으로 정의한 온도 분포 문제</h2>
+<p>팀 보고서는 기존 차량의 과거 내구 주행에서 셀 위치에 따른 최대 온도차가 약 13도까지 벌어진 상황을 문제로 삼았습니다. 보고서에 기재된 주행은 41분·약 4 kWh 소비, 최대 팩 전류 111.9 A, 최고 셀 온도 41도입니다. 이 과거 기록은 열원과 모델 비교의 출발점이며, AEF-26의 동적 경기 완주 기록으로 소개하지 않습니다.</p>
+<p>최고 온도 하나를 낮추는 것보다 공기가 도달하지 않는 구역의 편차를 줄이는 방향을 검토했습니다. 팀의 해결 구상은 inlet 안쪽에 곡률을 더해 공기를 팩 하단으로 보내는 유로 가이드입니다. 기본 박스와 세그먼트를 유지한다는 제약이 부품의 위치·형상·제작 방식을 결정하는 입력이 되었습니다.</p>
+<p>&gt; 근거: 「실주행 데이터 기반 검증과 CFD 자동화를 통한 배터리 팩 저비용 열관리 최적화」 2~6쪽.</p><nav class="chapter-nav"><a href="../2/index.html">51개 후보 검토와 실제 부품 적용</a> · <a href="../3/index.html">팀 수상과 검증의 다음 단계</a></nav></main></div>
+<footer><a href="https://github.com/FlyingDogPooBug/engineering-portfolio">GitHub 저장소</a> · <a href="https://www.linkedin.com/in/yongmin-kwon-bb807939b/">LinkedIn</a></footer>
+</body></html>
