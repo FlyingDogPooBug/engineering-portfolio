@@ -1,5 +1,8 @@
-# Yongmin Kwon · 권용민
+# Portfolio site
 
-## [한국어 포트폴리오](README.ko.md)
+The root index opens the language selector. Both editions link to the same project hierarchy and keep the matching page when switching languages.
 
-## [English Portfolio](README.en.md)
+Update the source records under content, then run:
+
+    python scripts/build_portfolio.py
+    python -m http.server 8000 --directory site
