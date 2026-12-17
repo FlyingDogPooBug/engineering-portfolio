@@ -14,6 +14,12 @@ I designed and built mechanical hardware for a test rig that could reproduce and
 
 ![0ERROR prototype and monitoring display at the 2026 Ajou University PaRan Semester showcase.](../../../site/assets/history/zeroerror-showcase.jpg)
 
+![Yongmin Kwon explaining the 0ERROR project poster at the Paran Semester showcase on December 9, 2026.](../../../site/assets/history/0error-paran-poster-explanation-portfolio.jpg)
+
+![Yongmin Kwon beside the coolant testbed and monitoring display at the showcase.](../../../site/assets/history/0error-paran-test-rig-demonstration-portfolio.jpg)
+
+![Team 0ERROR received the Grand Prize on December 9, 2026. Photo courtesy of Ajou University’s Office of Educational Innovation.](../../../site/assets/history/0error-showcase-grand-prize.jpg)
+
 ## Project Details
 
 - [Mechanical design of the cooling testbed](zeroerror/1.md)

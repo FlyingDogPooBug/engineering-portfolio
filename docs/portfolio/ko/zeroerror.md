@@ -14,6 +14,12 @@
 
 ![2026년 아주대학교 파란학기제 성과발표회에 전시한 0ERROR 시제품과 모니터링 화면.](../../../site/assets/history/zeroerror-showcase.jpg)
 
+![권용민이 2026년 12월 9일 파란학기제 성과발표회에서 0ERROR 프로젝트 포스터를 설명하는 모습.](../../../site/assets/history/0error-paran-poster-explanation-portfolio.jpg)
+
+![성과발표회에서 냉각수 순환 시험장치와 모니터링 화면을 살펴보는 권용민.](../../../site/assets/history/0error-paran-test-rig-demonstration-portfolio.jpg)
+
+![2026년 12월 9일 0ERROR 팀의 훌륭한 뱃사공상 대상 수상. 사진 제공 아주대학교 교육혁신팀.](../../../site/assets/history/0error-showcase-grand-prize.jpg)
+
 ## 세부 프로젝트
 
 - [냉각 시험장치 설계와 제작](zeroerror/1.md)

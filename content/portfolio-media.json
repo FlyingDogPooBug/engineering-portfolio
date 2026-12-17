@@ -281,6 +281,27 @@
           "ko": "2026년 아주대학교 파란학기제 성과발표회에 전시한 0ERROR 시제품과 모니터링 화면.",
           "en": "0ERROR prototype and monitoring display at the 2026 Ajou University PaRan Semester showcase."
         }
+      },
+      {
+        "path": "assets/history/0error-paran-poster-explanation-portfolio.jpg",
+        "caption": {
+          "ko": "권용민이 2026년 12월 9일 파란학기제 성과발표회에서 0ERROR 프로젝트 포스터를 설명하는 모습.",
+          "en": "Yongmin Kwon explaining the 0ERROR project poster at the Paran Semester showcase on December 9, 2026."
+        }
+      },
+      {
+        "path": "assets/history/0error-paran-test-rig-demonstration-portfolio.jpg",
+        "caption": {
+          "ko": "성과발표회에서 냉각수 순환 시험장치와 모니터링 화면을 살펴보는 권용민.",
+          "en": "Yongmin Kwon beside the coolant testbed and monitoring display at the showcase."
+        }
+      },
+      {
+        "path": "assets/history/0error-showcase-grand-prize.jpg",
+        "caption": {
+          "ko": "2026년 12월 9일 0ERROR 팀의 훌륭한 뱃사공상 대상 수상. 사진 제공 아주대학교 교육혁신팀.",
+          "en": "Team 0ERROR received the Grand Prize on December 9, 2026. Photo courtesy of Ajou University’s Office of Educational Innovation."
+        }
       }
     ],
     "sections": {
@@ -319,6 +340,27 @@
         }
       ],
       "4": [
+        {
+          "path": "assets/history/0error-paran-poster-explanation-portfolio.jpg",
+          "caption": {
+            "ko": "권용민이 2026년 12월 9일 파란학기제 성과발표회에서 0ERROR 프로젝트 포스터를 설명하는 모습.",
+            "en": "Yongmin Kwon explaining the 0ERROR project poster at the Paran Semester showcase on December 9, 2026."
+          }
+        },
+        {
+          "path": "assets/history/0error-paran-test-rig-demonstration-portfolio.jpg",
+          "caption": {
+            "ko": "성과발표회에서 냉각수 순환 시험장치와 모니터링 화면을 살펴보는 권용민.",
+            "en": "Yongmin Kwon beside the coolant testbed and monitoring display at the showcase."
+          }
+        },
+        {
+          "path": "assets/history/0error-showcase-grand-prize.jpg",
+          "caption": {
+            "ko": "2026년 12월 9일 0ERROR 팀의 훌륭한 뱃사공상 대상 수상. 사진 제공 아주대학교 교육혁신팀.",
+            "en": "Team 0ERROR received the Grand Prize on December 9, 2026. Photo courtesy of Ajou University’s Office of Educational Innovation."
+          }
+        },
         {
           "path": "assets/history/zeroerror-showcase.jpg",
           "caption": {
@@ -483,6 +525,15 @@
           "caption": {
             "ko": "2023 KSAE 대회의 A-FA 134번 전기 포뮬러 차량과 검차 스티커.",
             "en": "Inspection decals on A-FA’s No. 134 electric Formula car at the 2023 KSAE student competition."
+          }
+        }
+      ],
+      "2": [
+        {
+          "path": "assets/history/0error-showcase-grand-prize.jpg",
+          "caption": {
+            "ko": "2026년 12월 9일 0ERROR 팀의 훌륭한 뱃사공상 대상 수상. 사진 제공 아주대학교 교육혁신팀.",
+            "en": "Team 0ERROR received the Grand Prize on December 9, 2026. Photo courtesy of Ajou University’s Office of Educational Innovation."
           }
         }
       ]
