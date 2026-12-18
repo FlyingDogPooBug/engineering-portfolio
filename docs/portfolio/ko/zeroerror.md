@@ -30,6 +30,8 @@
 
 - [성과발표회와 영어 질의응답](zeroerror/4.md)
 
+- [전용호 교수님과의 마지막 면담](zeroerror/5.md)
+
 ## 출처
 
 - [아주대학교 파란학기제 소개](https://www.ajou.ac.kr/ace/paran/about.do)

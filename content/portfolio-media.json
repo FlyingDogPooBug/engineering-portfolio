@@ -368,6 +368,36 @@
             "en": "0ERROR prototype and monitoring display at the 2026 Ajou University PaRan Semester showcase."
           }
         }
+      ],
+      "5": [
+        {
+          "path": "assets/history/0error-final-meeting-group.jpg",
+          "caption": {
+            "ko": "파란학기제 대상을 가운데 두고 전용호 교수님과 함께 찍은 단체사진.",
+            "en": "Team 0ERROR with Professor Yongho Jeon and the Paran Semester Grand Prize at the center."
+          }
+        },
+        {
+          "path": "assets/history/0error-final-meeting-paran.jpg",
+          "caption": {
+            "ko": "아주대학교 파란학기제 성과발표회 훌륭한 뱃사공상 대상.",
+            "en": "Grand Prize at Ajou University’s Paran Semester showcase."
+          }
+        },
+        {
+          "path": "assets/history/0error-final-meeting-startup.jpg",
+          "caption": {
+            "ko": "경기청년창업축제 연합창업동아리 경진대회 우수상.",
+            "en": "Excellence Award in the joint startup club competition at the Gyeonggi Youth Startup Festival."
+          }
+        },
+        {
+          "path": "assets/history/0error-final-meeting-vehicle.jpg",
+          "caption": {
+            "ko": "대학생 자작자동차 발표대회 우수상.",
+            "en": "Excellence Award in the student vehicle design presentation competition."
+          }
+        }
       ]
     }
   },

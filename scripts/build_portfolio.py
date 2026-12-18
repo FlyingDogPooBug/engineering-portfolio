@@ -320,6 +320,12 @@ def record_pages(lang, group, groups, entries, artwork):
             subpage = f"{lang}/{subroute}/index.html"
             section_links.append(f'<li>{anchor(url_from(page, subpage), heading)}</li>')
             content = parent_link(subpage, lang, route) + f'<h1>{escape(heading)}</h1>{paragraph_sections([section], lang)}'
+            if section.get("videos"):
+                links = " · ".join(
+                    anchor(escape(video["url"], quote=True), video["title"][lang])
+                    for video in section["videos"]
+                )
+                content += f'<p>{links}</p>'
             details = artwork.get(entry["id"], {}).get("sections", {}).get(str(number), [])
             content += "".join(render_figure(subpage, item["path"], item["caption"][lang]) for item in details)
             layout(subpage, lang, heading, content, groups, subroute, route)
@@ -371,6 +377,10 @@ def github_editions(lang, groups, project_data, artwork, case_groups):
                 f'[{"English" if other == "en" else "한국어"}](../../{other}/{identifier}/{number}.md)',
                 *section["paragraphs"][lang],
             ]
+            if section.get("videos"):
+                chapter.append(" · ".join(
+                    f'[{video["title"][lang]}]({video["url"]})' for video in section["videos"]
+                ))
             figures = artwork.get(identifier, {}).get("sections", {}).get(str(number), [])
             chapter += [
                 f'![{item["caption"][lang]}](../../../../site/{item["path"]})'

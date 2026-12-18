@@ -30,6 +30,8 @@ I designed and built mechanical hardware for a test rig that could reproduce and
 
 - [Project showcase and English Q&A](zeroerror/4.md)
 
+- [Our final Paran Semester meeting](zeroerror/5.md)
+
 ## Sources
 
 - [Ajou University Paran Semester program](https://www.ajou.ac.kr/ace/paran/about.do)
